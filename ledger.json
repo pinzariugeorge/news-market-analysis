@@ -149,6 +149,10 @@
   {
    "date": "2026-11-27",
    "equity": 1969.83
+  },
+  {
+   "date": "2026-11-30",
+   "equity": 1969.83
   }
  ],
  "notes": [
@@ -445,6 +449,11 @@
    "time": "2026-11-30T07:10:39Z",
    "agent": "trader",
    "text": "0 orders. European futures are higher on a tech rebound with VIX -11%, while oil heads for a monthly loss as OPEC+ defers its 2027 decision and gold bounces inside a down month. All traded-name quotes are about 62 hours old (Friday close), so no entry is priced on current data and nothing clears the primary-source, name-specific bar with enough expected move."
+  },
+  {
+   "time": "2026-11-30T16:51:58Z",
+   "agent": "reviewer",
+   "text": "Quiet day for the account. The trader placed no orders. All quotes were about 62 hours old, from Friday's close, so it would not enter on stale prices. No name-specific, primary-source long reached the 0.52 confidence bar. The news that mattered: UBS upgraded Boliden with a SEK 600 target. Novartis had a mixed Phase III in hidradenitis suppurativa; one of two trials met. OPEC+ delayed its 2027 decision amid an Iraq quota dispute. Brent at 91.9 stays below the 98 dollar trigger. A Missouri court "
   }
  ],
  "custody_paid": 0.0106,
