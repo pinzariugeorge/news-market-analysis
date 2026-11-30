@@ -1,0 +1,57 @@
+{
+  "decision_day": "2026-11-30",
+  "decided_at": "2026-11-30T07:09:00Z",
+  "market_view": "European futures are higher on a tech rebound with VIX -11%, while oil heads for a monthly loss as OPEC+ defers its 2027 decision and gold bounces inside a down month. All traded-name quotes are about 62 hours old (Friday close), so no entry is priced on current data and nothing clears the primary-source, name-specific bar with enough expected move.",
+  "would_change_my_mind": "A fresh quote plus a primary-source, name-specific event (e.g. a company release confirming a deal or an upgrade-driven re-rating holding after the open) with an expected move well above twice entry cost.",
+  "themes": {
+    "oil_gas": {"action": "flat", "symbol": null, "horizon_days": 10, "confidence": 0.45, "catalyst": "OPEC Deadlocked as Iraq Demands Higher Oil Production Quota - OilPrice.com - 2026-11-30", "reasoning": "Continuation of a known story; Brent 91.9 (possible roll effect) is well below the $98 trigger and WTI moves the other way. No name-specific new event."},
+    "gold_miners": {"action": "flat", "symbol": null, "horizon_days": 5, "confidence": 0.45, "catalyst": "Gold, silver prices rise as global equity rally eases selling pressure - Business Standard - 2026-11-30", "reasoning": "Metal-price continuation only, against Fed hike bets and a firmer USD; nothing stock-specific."},
+    "chips": {"action": "flat", "symbol": null, "horizon_days": 5, "confidence": 0.45, "catalyst": "Infineon Technologies AG : JP Morgan gives a Buy rating - marketscreener.com - 2026-11-30", "reasoning": "Likely a reiteration; the 6-case lesson forbids up calls on secondary or already-published events into this sector, and MATCH Act curb risk remains."},
+    "pharma": {"action": "flat", "symbol": null, "horizon_days": 5, "confidence": 0.48, "catalyst": "Novartis's Rhapsido Delivers Mixed Results in Skin Disease Trial - WSJ - 2026-11-30", "reasoning": "New and specific but points down, and longs only; Bayer settlement item is a continuation from a promotional source."},
+    "copper_uranium": {"action": "flat", "symbol": null, "horizon_days": 10, "confidence": 0.5, "catalyst": "UBS upgrades Boliden to buy (neutral), price target SEK 600 (500) - marketscreener.com - 2026-11-30", "reasoning": "A real new rating change, but the quote is 62 hours old and the gap at the open is unknown; confidence below 0.52 for a real entry, logged as a shadow instead."},
+    "gold_etp": {"action": "flat", "symbol": null, "horizon_days": 5, "confidence": 0.45, "catalyst": "Gold retreats further from one-week high; eyes $3,650 amid Fed hike bets and firmer USD - FXStreet - 2026-11-30", "reasoning": "Mixed gold signals; 4GLD.DE up 5d shadow already pending."},
+    "sector_etf": {"action": "flat", "symbol": null, "horizon_days": 10, "confidence": 0.45, "catalyst": "OPEC+ delays 2027 production decision - FXStreet - 2026-11-30", "reasoning": "No sector-wide primary catalyst with enough expected move."},
+    "uranium_etf": {"action": "flat", "symbol": null, "horizon_days": 10, "confidence": 0.4, "catalyst": "Yellow Cake: Index selling fallout - Stockopedia - 2026-11-29", "reasoning": "Stale and negative; rest is promotional small-cap noise."},
+    "broad_index": {"action": "flat", "symbol": null, "horizon_days": 5, "confidence": 0.45, "catalyst": "German CPI due 2026-11-30 - marketscreener - 2026-11-30", "reasoning": "Futures up on mood, not a named catalyst; quotes stale."}
+  },
+  "orders": [],
+  "shadow": [
+    {"symbol": "BOL.ST", "direction": "up", "horizon_days": 10, "confidence": 0.52, "catalyst": "UBS upgrades Boliden to buy (neutral), price target SEK 600 (500) - marketscreener.com - 2026-11-30"},
+    {"symbol": "NOVN.SW", "direction": "down", "horizon_days": 5, "confidence": 0.52, "catalyst": "Novartis's Rhapsido Delivers Mixed Results in Skin Disease Trial - WSJ - 2026-11-30"},
+    {"symbol": "EQNR.OL", "direction": "down", "horizon_days": 5, "confidence": 0.5, "catalyst": "BNP Paribas cuts price target for Equinor to NOK 325 (340), reiterates underperform - marketscreener.com - 2026-11-30"}
+  ],
+  "handoff": {
+    "run_id": "eu-2026-11-30-a",
+    "written_at": "2026-11-30T07:09:00Z",
+    "decision_day": "2026-11-30",
+    "data_cutoff": "2026-11-30",
+    "what_changed": "No orders: all quotes ~62h old (Friday close) and no primary-source name-specific long cleared 0.52. New: UBS upgrades Boliden (PT SEK 600), Novartis HS Phase III mixed (1 of 2 met), OPEC+ delays 2027 decision with Iraq quota dispute, Bayer Roundup settlement court-approved, Spain election PP+Vox majority, German CPI due. No new shadows scored (up 1/10, down 7/7); shadows sent only on names in the traded table (STLAP.PA and ASML.AS were likely rejected as not in the table).",
+    "families": {
+      "oil_gas": {"position": "flat", "why": "OPEC+ deferral and Iraq quota fight are continuation; Brent 91.9 below $98 trigger, possible roll distortion."},
+      "gold_miners": {"position": "flat", "why": "Gold +1.27% bounce in a down month against Fed hike bets; nothing stock-specific."},
+      "chips": {"position": "flat", "why": "JPM Infineon Buy looks like reiteration; ledger blocks up calls on such events; MATCH Act curb risk."},
+      "pharma": {"position": "flat", "why": "Novartis mixed Phase III points down; Bayer settlement is continuation from promo source."},
+      "copper_uranium": {"position": "flat", "why": "Boliden UBS upgrade is new but quote stale; tracked by BOL.ST up 10d shadow."}
+    },
+    "open_storylines": [
+      {"name": "Boliden UBS upgrade", "status": "open", "note": "Check BOL.ST reaction vs 42.44 EUR Friday close; BOL.ST up 10d shadow.", "first_seen": "2026-11-30"},
+      {"name": "Novartis HS Phase III mixed", "status": "open", "note": "NOVN.SW reaction; NOVN.SW down 5d shadow.", "first_seen": "2026-11-30"},
+      {"name": "OPEC+ deferral, Iraq quota", "status": "open", "note": "Need confirmed supply change and Brent above $98 (watch roll distortion); EQNR.OL and TTE.PA up shadows pending, EQNR.OL down 5d new.", "first_seen": "2026-11-27"},
+      {"name": "US curbs on ASML, MATCH Act", "status": "escalating", "note": "Watch US decision and G20; ASML.AS not in table, use VVSM.DE/BESI.AS for shadows.", "first_seen": "2026-11-18"},
+      {"name": "Fed, PCE and gold", "status": "open", "note": "Gold 3685.9 with Fed hike bets; PCE still missing; 4GLD.DE up 5d pending.", "first_seen": "2026-11-12"},
+      {"name": "Copper vs China demand", "status": "open", "note": "HG=F +2.18%, Codelco write-downs; ANTO.L down 10d pending.", "first_seen": "2026-11-16"},
+      {"name": "Sanofi/Insmed, Moody's outlook", "status": "open", "note": "SAN.PA down shadows pending.", "first_seen": "2026-11-20"},
+      {"name": "Bayer Roundup and China", "status": "open", "note": "Missouri court approved $7.25bn settlement; BAYN.DE up 5d and 10d shadows pending.", "first_seen": "2026-11-20"},
+      {"name": "Spain election PP+Vox", "status": "open", "note": "Possible effect on REP.MC and IBEX; no catalyst yet.", "first_seen": "2026-11-30"},
+      {"name": "Kazakhstan uranium", "status": "fading", "note": "Secondary only; URNU.DE up 10d pending.", "first_seen": "2026-11-20"},
+      {"name": "US tariffs on China and Europe", "status": "fading", "note": "Confirm outcome from a primary source.", "first_seen": "2026-11-17"}
+    ],
+    "pending_orders": [],
+    "next_job": "Keep handoff under 6000 bytes. Check quote age first; do not enter on stale quotes. Confirm whether BOL.ST, NOVN.SW and EQNR.OL shadows were accepted. Check BOL.ST and NOVN.SW reactions, German CPI, PCE and gold, OPEC+ vs Brent $98 (roll), US ASML/MATCH decision. Record newly scored shadows and update the ledger. Buy only on a primary-source, name-specific new event with expected move well above twice entry cost and honest confidence of 0.52 or more.",
+    "lessons": [
+      {"rule": "Up calls on an already-published or secondary-source company event, made into a falling sector, lose money; such a call needs a primary-source new event (5+ cases, tightens the catalyst test).", "cases": 6, "evidence": "IFX.DE long -9.88%; shadows BP.L up -0.18%, STMPA.PA up -2.38%, IFX.DE up 5d -11.18%, IFX.DE up 10d -16.63%, BESI.AS up 5d -8.14%, all wrong. GSK.L up +2.70% right had a primary catalyst."},
+      {"rule": "Hypothesis: down calls on gold miners work when gold breaks lower on rate-hike bets.", "cases": 2, "evidence": "Shadows FRES.L down 5d -11.19% and G2X.DE down 5d -9.49%, both right."},
+      {"rule": "Hypothesis: down calls on European chips work while US export curbs escalate.", "cases": 3, "evidence": "Shadows STMPA.PA down 5d -4.61% and -12.54%, IFX.DE down 5d -16.00%, all right."}
+    ]
+  }
+}
