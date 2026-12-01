@@ -1,0 +1,58 @@
+{
+  "decision_day": "2026-12-01",
+  "decided_at": "2026-12-01T07:10:00Z",
+  "market_view": "Quotes are ~15h old (30 Nov closes) and Brent's -6.35% looks like a contract roll against WTI +1.87%, so prices cannot be trusted for entry. Copper is up 2.76% without a named catalyst, and the overnight company news (Eni LNG FID, Bayer settlement, Novartis mixed data, MATCH Act reports) is continuation or secondary, so nothing clears the primary-source new-event bar.",
+  "would_change_my_mind": "A fresh live quote together with a primary-source, name-specific new event (for example a company release with guidance change or a confirmed supply shock with Brent above $98 on a clean print) with expected move well above twice entry cost.",
+  "themes": {
+    "oil_gas": {"action": "flat", "symbol": null, "horizon_days": 10, "confidence": 0.48, "catalyst": "Eni, YPF and XRG take FID on $50 billion Argentina LNG project - Trend News Agency - 2026-12-01", "reasoning": "LNG FID is long-dated capex continuing a known story from a secondary source; Brent print is suspect (roll) and quotes are stale."},
+    "gold_miners": {"action": "flat", "symbol": null, "horizon_days": 5, "confidence": 0.0, "catalyst": "none", "reasoning": "No company-specific news for FRES.L or EDV.L; gold +0.20% is mood."},
+    "chips": {"action": "flat", "symbol": null, "horizon_days": 5, "confidence": 0.0, "catalyst": "MATCH Act, ASML: Dutch reportedly sought EU backing - NeoTeo - 2026-12-01", "reasoning": "Unconfirmed report with ambiguous direction; nothing touches IFX.DE or STMPA.PA directly and the ledger blocks up calls on such events."},
+    "pharma": {"action": "flat", "symbol": null, "horizon_days": 5, "confidence": 0.46, "catalyst": "Court approves Bayer's $7.25B Roundup settlement - Farmers' Advance - 2026-12-01", "reasoning": "Bayer approval is a continuation already reported last run, from a secondary source; Novartis mixed data tilts down, not a long."},
+    "copper_uranium": {"action": "flat", "symbol": null, "horizon_days": 10, "confidence": 0.0, "catalyst": "none", "reasoning": "Copper +2.76% has no named supply catalyst; Boliden UBS upgrade is already tracked by a shadow and quotes are stale."},
+    "gold_etp": {"action": "flat", "symbol": null, "horizon_days": 5, "confidence": 0.0, "catalyst": "none", "reasoning": "No gold-specific event; 4GLD.DE up shadow still pending."},
+    "sector_etf": {"action": "flat", "symbol": null, "horizon_days": 5, "confidence": 0.0, "catalyst": "none", "reasoning": "No sector-wide named catalyst that clears 0.52."},
+    "uranium_etf": {"action": "flat", "symbol": null, "horizon_days": 10, "confidence": 0.48, "catalyst": "Silex Systems-Cameco JV Granted Approval for Proposed US Uranium Laser Enrichment Facility - Small Caps - 2026-12-01", "reasoning": "Enrichment approval is not a uranium supply/demand shock for URNU.DE holdings in the near term; URNU.DE up 10d shadow already pending."},
+    "broad_index": {"action": "flat", "symbol": null, "horizon_days": 5, "confidence": 0.0, "catalyst": "none", "reasoning": "Macro mood only (Iran, sticky inflation, Spain politics); not a catalyst."}
+  },
+  "orders": [],
+  "shadow": [
+    {"symbol": "ENI.MI", "direction": "up", "horizon_days": 10, "confidence": 0.47, "catalyst": "Eni, YPF and XRG take FID on $50 billion Argentina LNG project - Trend News Agency - 2026-12-01"},
+    {"symbol": "VVSM.DE", "direction": "down", "horizon_days": 5, "confidence": 0.50, "catalyst": "MATCH Act, ASML: Dutch reportedly sought EU backing - NeoTeo - 2026-12-01"},
+    {"symbol": "AZN.L", "direction": "down", "horizon_days": 5, "confidence": 0.46, "catalyst": "ICER calls for steep price cut on AstraZeneca's hypertension drug Baxfendy - FirstWord Pharma - 2026-12-01"}
+  ],
+  "handoff": {
+    "run_id": "eu-rev-2026-12-01",
+    "written_at": "2026-12-01T07:10:00Z",
+    "decision_day": "2026-12-01",
+    "data_cutoff": "2026-12-01",
+    "what_changed": "No orders: quotes ~880-950 min old (30 Nov closes), Brent -6.35% vs WTI +1.87% likely roll, and no primary-source name-specific new event cleared 0.52. Equity 1969.83 EUR, total -1.51%, no positions. News: Eni/YPF/XRG Argentina LNG FID, Equinor buyback tranche 4 (routine), Bayer settlement court-approved (continuation), Novartis HS mixed, Silex-Cameco enrichment approval, MATCH Act Dutch-EU report, copper +2.76% no catalyst; no newly scored shadows this run.",
+    "families": {
+      "oil_gas": {"position": "flat", "why": "Eni FID is long-dated continuation; Brent print suspect, below $98 trigger."},
+      "gold_miners": {"position": "flat", "why": "No stock-specific news; gold +0.20%."},
+      "chips": {"position": "flat", "why": "MATCH Act report unconfirmed and ambiguous; VVSM.DE down 5d shadow added."},
+      "pharma": {"position": "flat", "why": "Bayer continuation, Novartis mixed (down tilt), AZN ICER price-cut call; AZN.L down 5d shadow added."},
+      "copper_uranium": {"position": "flat", "why": "Copper rally lacks named catalyst; BOL.ST up 10d shadow tracks UBS upgrade."}
+    },
+    "open_storylines": [
+      {"name": "Boliden UBS upgrade", "status": "open", "note": "BOL.ST 43.71 EUR at 30 Nov vs 42.44 Friday; confirm BOL.ST up 10d shadow accepted.", "first_seen": "2026-11-30"},
+      {"name": "Novartis HS Phase III mixed", "status": "open", "note": "NOVN.SW reaction on fresh quote; NOVN.SW down 5d shadow pending.", "first_seen": "2026-11-30"},
+      {"name": "OPEC+ deferral, Iraq quota/exit denial", "status": "open", "note": "Iraq OPEC exit denied twice; need confirmed supply change and clean Brent above $98 (roll).", "first_seen": "2026-11-27"},
+      {"name": "Eni Argentina LNG FID", "status": "open", "note": "ENI.MI up 10d shadow; watch reaction and any capex/dividend comment.", "first_seen": "2026-12-01"},
+      {"name": "US curbs on ASML, MATCH Act", "status": "escalating", "note": "Dutch reportedly sought EU backing; watch US decision; shadows via VVSM.DE/BESI.AS.", "first_seen": "2026-11-17"},
+      {"name": "Fed, PCE, euro HICP and gold", "status": "open", "note": "Gold 3673; sticky-inflation repricing; flash HICP due; 4GLD.DE up 5d pending.", "first_seen": "2026-11-16"},
+      {"name": "Copper vs China demand", "status": "open", "note": "HG=F +2.76% no catalyst; ANTO.L down 10d pending.", "first_seen": "2026-11-16"},
+      {"name": "Sanofi/Insmed, Moody's", "status": "open", "note": "SAN.PA down shadows pending.", "first_seen": "2026-11-20"},
+      {"name": "Bayer Roundup settlement", "status": "open", "note": "Court approved $7.25bn; appeals/opt-outs; BAYN.DE up 5d and 10d shadows pending.", "first_seen": "2026-11-27"},
+      {"name": "AstraZeneca ICER Baxfendy price cut", "status": "open", "note": "AZN.L down 5d shadow; FDA priority review headline is secondary.", "first_seen": "2026-12-01"},
+      {"name": "Uranium enrichment / Kazakhstan", "status": "fading", "note": "Silex-Cameco approval; URNU.DE up 10d pending.", "first_seen": "2026-11-20"},
+      {"name": "Spain PP+Vox", "status": "open", "note": "Possible REP.MC/IBEX effect; no catalyst yet.", "first_seen": "2026-11-30"}
+    ],
+    "pending_orders": [],
+    "next_job": "Keep handoff under 6000 bytes. Check quote age first; do not enter on stale quotes. Confirm ENI.MI, VVSM.DE, AZN.L shadows accepted. Check BOL.ST/NOVN.SW reactions, euro HICP, PCE and gold, OPEC+/Iraq vs clean Brent $98, US ASML/MATCH decision. Record newly scored shadows into the ledger. Buy only on a primary-source, name-specific new event with expected move well above twice entry cost and honest confidence >= 0.52.",
+    "lessons": [
+      {"rule": "Up calls on an already-published or secondary-source company event, made into a falling sector, lose money; such a call needs a primary-source new event (5+ cases, tightens the catalyst test).", "cases": 9, "evidence": "IFX.DE long -9.88%; shadows BP.L up -0.18%, STMPA.PA up -2.38%, IFX.DE up 5d -11.18%, IFX.DE up 10d -16.63%, BESI.AS up -8.14%, IFX.DE up 5d (Vertiv) -11.87%, STMPA.PA up 5d (Roth initiation) -9.76%, ENI.MI up 5d (Ithaca dividend) -0.87%, all wrong. Primary approvals: GSK.L +2.70% and SAN.PA +16.54% right, NOVN.SW FDA approval -5.27% wrong (primary is necessary, not sufficient)."},
+      {"rule": "Hypothesis: down calls on gold miners work when gold breaks lower on rate-hike bets.", "cases": 1, "evidence": "FRES.L down 5d -11.19% and G2X.DE down 5d -9.49% right, but FRES.L down 5d (11-20, rate-hike bets) +2.59% wrong; lowered."},
+      {"rule": "Hypothesis: down calls on European chips work while US export curbs escalate.", "cases": 3, "evidence": "STMPA.PA down 5d -4.61% and -12.54%, IFX.DE down 5d -16.00%, all right."}
+    ]
+  }
+}
