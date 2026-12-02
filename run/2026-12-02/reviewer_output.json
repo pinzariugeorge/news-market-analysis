@@ -1,0 +1,45 @@
+{
+ "report": "A quiet day with no trades. At the 07:09 UTC morning run, quotes were again 880 to 950 minutes old, so they were Monday's closes. No company had a primary-source, name-specific new event that cleared the 0.52 confidence bar, so the trader stayed flat. That was the rules working, not a view on the market. The backdrop: Brent fell 1.9 percent to about 93 dollars despite Iran and Hormuz headlines, still below the 98 dollar trigger. Euro area inflation cooled and European stocks rose. US job openings data revived bets on a half-point Fed hike, which is a headwind for gold, near 3634. Copper bounced 2.4 percent after its worst month in 15 years. No orders, no fills, no costs. No open positions, so there are no exit dates or stops to watch. The day result is zero. Equity is 1969.83 euros, down 1.51 percent since the start, all from the one closed Infineon trade. Reconcile is consistent. One oddity: the Aker BP down shadow call was rejected, and the input does not say why. Shadow record so far: down calls 8 of 12 right, up calls only 4 of 19. With this few cases that gap may be luck, and one flat day proves nothing.",
+ "questions": [
+  "Every morning run sees closes 15 hours old. Should we move the decision run to after the European open, or treat stale quotes as a hard no-entry rule as we do now?",
+  "The Aker BP down shadow was rejected with no reason in the day report. Was it a duplicate, a rule breach or a data problem, and should the close job log the rejection reason?",
+  "Down shadows are 8 of 12 right, up shadows 4 of 19. Should the catalyst test or confidence bar differ by direction, and does the wrong Sanofi down call on its own 41bn Insmed purchase (+17.8%) mean acquirer reactions need a separate rule?"
+ ],
+ "handoff": {
+  "run_id": "eu-rev-2026-12-02",
+  "written_at": "2026-12-02T18:00:00Z",
+  "decision_day": "2026-12-02",
+  "data_cutoff": "2026-12-02",
+  "what_changed": "No orders or fills; quotes ~880-950 min old at 07:09 UTC and no primary-source new event cleared 0.52. Brent -1.90% to 92.99; euro HICP cooled, STOXX up; JOLTS revived Fed 50bp bets; copper +2.39%. Equity 1969.83 EUR, day 0.00, total -1.51%. Reconcile consistent. Warning: AKRBP.OL down 5d shadow rejected (reason not given). No new closed trade; ledger unchanged.",
+  "families": {
+   "oil_gas": {"position": "flat", "why": "Hormuz headlines are continuation; Brent 92.99, below the $98 trigger."},
+   "gold_miners": {"position": "flat", "why": "Endeavour resource is not reserve or output; Fed hike bets a headwind; EDV.L up, FRES.L down shadows only."},
+   "chips": {"position": "flat", "why": "No new primary event; VVSM.DE down shadow on US chip bill."},
+   "pharma": {"position": "flat", "why": "Bayer PCB and Novo items are continuation or small; no primary approval."},
+   "copper_uranium": {"position": "flat", "why": "Boliden upgrades are secondary broker calls; BOL.ST up shadows only."}
+  },
+  "open_storylines": [
+   {"name": "Boliden upgrades (UBS, Pareto)", "status": "open", "note": "Two BOL.ST up 10d shadows pending; watch reaction on fresh quotes.", "first_seen": "2026-12-01"},
+   {"name": "Novartis Phase III results", "status": "fading", "note": "NOVN.SW down 5d shadow pending.", "first_seen": "2026-11-23"},
+   {"name": "OPEC+/Iraq and Iran Hormuz threats", "status": "open", "note": "Need confirmed supply change and Brent above $98; Brent 92.99.", "first_seen": "2026-11-23"},
+   {"name": "Eni Argentina LNG FID", "status": "open", "note": "ENI.MI up 10d shadow pending.", "first_seen": "2026-11-25"},
+   {"name": "US curbs on ASML, MATCH Act", "status": "escalating", "note": "The Hague preparing to fight the bill; watch US decision; VVSM.DE down 5d shadow.", "first_seen": "2026-11-18"},
+   {"name": "Fed hike bets, PCE, gold", "status": "open", "note": "JOLTS revived 50bp bets before the Fed meeting; gold 3634; 4GLD.DE up pending, FRES.L down 5d added.", "first_seen": "2026-11-20"},
+   {"name": "Copper vs China demand", "status": "open", "note": "Bounce +2.39% after worst month in 15 years; ANTO.L down 10d pending.", "first_seen": "2026-11-25"},
+   {"name": "Sanofi/Insmed, Moody's", "status": "open", "note": "SAN.PA down 5d (11-24) scored wrong +17.80%; other SAN.PA down shadows pending.", "first_seen": "2026-11-24"},
+   {"name": "Bayer litigation (Roundup, PCB)", "status": "fading", "note": "PCB deal up to $67m; watch opt-outs; Bayer shadows pending.", "first_seen": "2026-11-23"},
+   {"name": "AstraZeneca ICER price cut", "status": "open", "note": "AZN.L down 5d shadow pending.", "first_seen": "2026-11-27"},
+   {"name": "Uranium term price record", "status": "fading", "note": "Term $99/lb; URNU.DE up 10d pending.", "first_seen": "2026-11-26"},
+   {"name": "Endeavour Sabodala-Massawa resource", "status": "open", "note": "EDV.L up 10d shadow; watch reserve or output guidance.", "first_seen": "2026-12-01"},
+   {"name": "Aker BP Ivar Aasen safety lapses", "status": "fading", "note": "AKRBP.OL down 5d shadow was rejected (reason not given); watch only for output curtailment.", "first_seen": "2026-12-01"},
+   {"name": "Stale quotes at decision time", "status": "open", "note": "07:09 UTC runs see ~880-950 min old closes; check feed timing before any entry.", "first_seen": "2026-11-27"}
+  ],
+  "pending_orders": [],
+  "next_job": "Keep handoff under 6000 bytes. Check quote age first; if >60 min stale, log it and do not enter. Find why the AKRBP.OL down shadow was rejected and confirm BOL.ST, EDV.L, VVSM.DE, FRES.L shadows accepted. Check Fed meeting/PCE and gold, Brent vs $98, US ASML/MATCH decision, BOL.ST reaction. Buy only on a primary-source, name-specific new event with expected move well above twice entry cost and honest confidence >= 0.52.",
+  "lessons": [
+   {"rule": "Up calls on an already-published or secondary-source company event, made into a falling sector, lose money; such a call needs a primary-source new event (5+ cases, tightens the catalyst test).", "cases": 11, "evidence": "IFX.DE long -9.88%; shadows BP.L up -0.18%, STMPA.PA up -2.38%, IFX.DE up 5d -11.18%, IFX.DE up 10d -16.63%, BESI.AS up -8.14%, IFX.DE up 5d (Vertiv) -11.87%, STMPA.PA up 5d (Roth) -9.76%, ENI.MI up 5d (Ithaca) -0.87%, BAYN.DE up 5d -1.46%, NOVN.SW up 5d (Leqvio) -1.58%, all wrong. Primary approvals: GSK.L +2.70% and SAN.PA +16.54% right; NOVN.SW FDA -5.27% and BAYN.DE FDA+DB 10d -6.97% wrong (primary is necessary, not sufficient)."},
+   {"rule": "Hypothesis: down calls on gold miners work when gold breaks lower on rate-hike bets.", "cases": 1, "evidence": "FRES.L down 5d -11.19% and G2X.DE down 5d -9.49% right, but FRES.L down 5d (11-20) +2.59% wrong; lowered."},
+   {"rule": "Hypothesis: down calls on European chips work while US export curbs escalate.", "cases": 4, "evidence": "STMPA.PA down 5d -4.61% and -12.54%, IFX.DE down 5d -16.00% and (11-23, curbs weigh) -2.24%, all right."}
+  ]
+ }
+}

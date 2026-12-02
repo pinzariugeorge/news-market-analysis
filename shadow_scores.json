@@ -462,5 +462,37 @@
   "exit_price": 44.41999816894531,
   "ret_pct": -2.24,
   "correct": true
+ },
+ "2026-11-24-SAN.PA-5": {
+  "id": "2026-11-24-SAN.PA-5",
+  "day": "2026-11-24",
+  "symbol": "SAN.PA",
+  "direction": "down",
+  "horizon_days": 5,
+  "confidence": 0.55,
+  "catalyst": "Sanofi pays $41bn for US biopharma Insmed - Financial Times - 2026-11-24",
+  "entry_price": 85.26000213623047,
+  "currency": "EUR",
+  "entry_cost_pct": 0.82,
+  "exit_date": "2026-12-01",
+  "exit_price": 100.44000244140625,
+  "ret_pct": 17.8,
+  "correct": false
+ },
+ "2026-11-24-EQNR.OL-5": {
+  "id": "2026-11-24-EQNR.OL-5",
+  "day": "2026-11-24",
+  "symbol": "EQNR.OL",
+  "direction": "up",
+  "horizon_days": 5,
+  "confidence": 0.5,
+  "catalyst": "Norway's Equinor signs 18-year gas supply deal with Germany's VNG - Reuters - 2026-11-24",
+  "entry_price": 380.5,
+  "currency": "NOK",
+  "entry_cost_pct": 0.67,
+  "exit_date": "2026-12-01",
+  "exit_price": 396.8999938964844,
+  "ret_pct": 4.31,
+  "correct": true
  }
 }
