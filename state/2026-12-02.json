@@ -1,0 +1,23 @@
+{
+ "date": "2026-12-02",
+ "steps": {
+  "collect": {
+   "at": "2026-12-02T07:08:56Z",
+   "ok": true,
+   "note": "80 headlines, 10 drivers, 32 quotes"
+  },
+  "researcher": {
+   "at": "2026-12-02T07:09:36Z",
+   "ok": true,
+   "note": ""
+  },
+  "trader": {
+   "at": "2026-12-02T07:10:34Z",
+   "ok": true,
+   "note": "0 orders: "
+  }
+ },
+ "warnings": [
+  "shadow: rejected call AKRBP.OL down 5"
+ ]
+}
