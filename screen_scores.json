@@ -1,0 +1,14 @@
+{
+ "2026-11-18-REP.MC-10": {
+  "day": "2026-11-18",
+  "symbol": "REP.MC",
+  "screens": [
+   "S2"
+  ],
+  "H": 10,
+  "entry_date": "2026-11-19",
+  "ret_pct": 0.42,
+  "basket_pct": 3.17,
+  "excess_pct": -2.75
+ }
+}
