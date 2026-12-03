@@ -1,0 +1,128 @@
+{
+ "run_id": "eu-rev-2026-12-03",
+ "written_at": "2026-12-03T07:09:00Z",
+ "decision_day": "2026-12-03",
+ "data_cutoff": "2026-12-03",
+ "what_changed": "No orders; quotes 879-949 min old at 07:09 UTC, pre-open. Novo FDA 25 mg oral Ozempic approval is the only primary new event; shadowed NOVO-B.CO up 5d, plus STMPA.PA up 5d (PICadvanced) and BP.L up 10d (Venezuela licence). Brent driver -3.30% to 92.18 conflicts with headlines; copper +1.99%, gold 3706; equity 1969.83 EUR, total -1.51%.",
+ "families": {
+  "oil_gas": {
+   "position": "flat",
+   "why": "BP Venezuela licence is long-dated; Brent below $98 and driver contradictory."
+  },
+  "gold_miners": {
+   "position": "flat",
+   "why": "Only macro gold move, nothing miner-specific."
+  },
+  "chips": {
+   "position": "flat",
+   "why": "ST bolt-on is small; Terafab/ASML order only reported."
+  },
+  "pharma": {
+   "position": "flat",
+   "why": "Novo dose approval is primary but modest; stale quotes; shadow only."
+  },
+  "copper_uranium": {
+   "position": "flat",
+   "why": "Copper bounce is macro continuation."
+  }
+ },
+ "open_storylines": [
+  {
+   "name": "Novo 25 mg oral Ozempic FDA approval",
+   "status": "open",
+   "note": "NOVO-B.CO up 5d shadow; watch reaction at Copenhagen open",
+   "first_seen": "2026-12-03"
+  },
+  {
+   "name": "OPEC+/Iraq and Iran Hormuz threats",
+   "status": "open",
+   "note": "Mines struck; need confirmed supply loss and Brent above $98; check BZ=F driver vs headlines (roll?)",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "name": "US curbs on ASML, MATCH Act; Terafab order",
+   "status": "escalating",
+   "note": "Watch US decision and whether Terafab EUV order is confirmed by ASML",
+   "first_seen": "2026-11-18"
+  },
+  {
+   "name": "Fed hike bets, PCE, gold",
+   "status": "open",
+   "note": "Soft ADP; gold 3706; 4GLD.DE up and FRES.L down shadows pending",
+   "first_seen": "2026-11-20"
+  },
+  {
+   "name": "Copper vs China demand",
+   "status": "open",
+   "note": "Copper +1.99% to 5.70; ANTO.L down 10d pending",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "name": "Boliden upgrades",
+   "status": "open",
+   "note": "BOL.ST up 10d shadows pending",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "name": "Sanofi/Insmed, UBS upgrade",
+   "status": "open",
+   "note": "UBS PT 120 is a broker call; SAN.PA shadows pending",
+   "first_seen": "2026-11-24"
+  },
+  {
+   "name": "Eni Argentina LNG FID",
+   "status": "open",
+   "note": "ENI.MI up 10d shadow pending",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "name": "Endeavour Sabodala-Massawa resource",
+   "status": "open",
+   "note": "EDV.L up 10d shadow; watch reserve or output guidance",
+   "first_seen": "2026-11-28"
+  },
+  {
+   "name": "AstraZeneca ICER price cut",
+   "status": "open",
+   "note": "AZN.L down 5d shadow pending",
+   "first_seen": "2026-11-27"
+  },
+  {
+   "name": "Bayer litigation (Roundup, PCB)",
+   "status": "fading",
+   "note": "Watch opt-outs; Bayer shadows pending",
+   "first_seen": "2026-11-16"
+  },
+  {
+   "name": "Uranium term price record",
+   "status": "fading",
+   "note": "URNU.DE up 10d pending",
+   "first_seen": "2026-11-25"
+  },
+  {
+   "name": "Stale quotes at decision time",
+   "status": "open",
+   "note": "07:09 UTC runs see ~880-950 min old closes; check feed timing before any entry",
+   "first_seen": "2026-11-27"
+  }
+ ],
+ "pending_orders": [],
+ "next_job": "Keep handoff under 6000 bytes. Check quote age first; if >60 min stale, log it and do not enter. Confirm NOVO-B.CO, STMPA.PA, BP.L shadows accepted and why AKRBP.OL was rejected. Check Fed/PCE and gold, Brent vs $98 and the BZ=F driver discrepancy, US ASML/MATCH decision, Terafab order confirmation. Buy only on a primary-source, name-specific new event with expected move well above twice entry cost and honest confidence >= 0.52.",
+ "lessons": [
+  {
+   "rule": "Up calls on an already-published or secondary-source company event, made into a falling sector, lose money; such a call needs a primary-source new event (tightens the catalyst test).",
+   "cases": 11,
+   "evidence": "IFX.DE long -9.88%; shadows BP.L up -0.18%, STMPA.PA up -2.38%, IFX.DE up 5d -11.18%, IFX.DE up 10d -16.63%, BESI.AS up -8.14%, IFX.DE up 5d (Vertiv) -11.87%, STMPA.PA up 5d (Roth) -9.76%, ENI.MI up 5d (Ithaca) -0.87%, BAYN.DE up 5d -1.46%, NOVN.SW up 5d (Leqvio) -1.58%, all wrong. Primary events: GSK.L +2.70%, SAN.PA +16.54%, EQNR.OL VNG deal +4.31% right; NOVN.SW FDA -5.27%, BAYN.DE FDA+DB 10d -6.97% wrong (primary is necessary, not sufficient)."
+  },
+  {
+   "rule": "Hypothesis: down calls on gold miners work when gold breaks lower on rate-hike bets.",
+   "cases": 1,
+   "evidence": "FRES.L down 5d -11.19% and G2X.DE down 5d -9.49% right, but FRES.L down 5d (11-20) +2.59% wrong; lowered."
+  },
+  {
+   "rule": "Hypothesis: down calls on European chips work while US export curbs escalate.",
+   "cases": 4,
+   "evidence": "STMPA.PA down 5d -4.61% and -12.54%, IFX.DE down 5d -16.00% and (11-23) -2.24%, all right."
+  }
+ ]
+}
