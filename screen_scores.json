@@ -10,5 +10,41 @@
   "ret_pct": 0.42,
   "basket_pct": 3.17,
   "excess_pct": -2.75
+ },
+ "2026-11-19-NOVN.SW-10": {
+  "day": "2026-11-19",
+  "symbol": "NOVN.SW",
+  "screens": [
+   "S2"
+  ],
+  "H": 10,
+  "entry_date": "2026-11-20",
+  "ret_pct": 4.24,
+  "basket_pct": 5.95,
+  "excess_pct": -1.71
+ },
+ "2026-11-19-REP.MC-10": {
+  "day": "2026-11-19",
+  "symbol": "REP.MC",
+  "screens": [
+   "S2"
+  ],
+  "H": 10,
+  "entry_date": "2026-11-20",
+  "ret_pct": 1.66,
+  "basket_pct": 5.95,
+  "excess_pct": -4.29
+ },
+ "2026-11-19-SAN.PA-10": {
+  "day": "2026-11-19",
+  "symbol": "SAN.PA",
+  "screens": [
+   "S2"
+  ],
+  "H": 10,
+  "entry_date": "2026-11-20",
+  "ret_pct": 18.64,
+  "basket_pct": 5.95,
+  "excess_pct": 12.68
  }
 }

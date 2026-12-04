@@ -1,0 +1,44 @@
+{
+  "report": "A quiet day for us. No trade. The trader ran at 07:09 UTC, and the latest quotes were 879 to 949 minutes old. By the rules, it did not enter. Overnight the mood was risk-off. Brent fell 3.43 percent to 89.75 dollars, still well below our 98 dollar trigger. Gold fell 2.68 percent to 3669.7. Copper fell 1.75 percent. Microsoft lost 2 percent on an encryption warning, and Bitcoin dropped 12 percent. European indices were flat. Company news was small: TotalEnergies buying Enerparc, BP on Plataforma Deltana, a small STMicro deal, a Pareto note on Boliden and an SEB downgrade of Aker BP. The trader logged shadow calls instead: TotalEnergies up and Boliden down, both over five days. No orders, no fills, no costs, no rejections. No open positions, so there are no exit dates or stops to watch. The day result is zero. Equity is 1969.83 euros, all cash, down 1.51 percent in total. The only realised loss is still the one Infineon trade. Reconcile is consistent, with no warnings. Staying out followed the rules, but one flat day says nothing about skill. The real problem is timing. Every morning run sees last night's closes, so entries are blocked by design. Also, shadow up calls are right only 25 percent of the time.",
+  "questions": [
+    "Every 07:09 UTC run sees quotes 880 to 950 minutes old, so the 60 minute staleness rule blocks every entry. Should we move the run to after the European open, or change the rule?",
+    "Shadow up calls are right 5 of 20 times (25 percent, mean move -2.58 percent), while down calls are 8 of 18. Should the trader's confidence for up calls be capped, or the catalyst test tightened further?",
+    "With a 2000 euro account, does the 'expected move above twice entry cost' hurdle leave room for any realistic trade, and should we check it against Saxo's minimum commissions?"
+  ],
+  "handoff": {
+    "run_id": "eu-rev-2026-12-04-b",
+    "written_at": "2026-12-04T18:00:00Z",
+    "decision_day": "2026-12-04",
+    "data_cutoff": "2026-12-04",
+    "what_changed": "No orders, no fills, no warnings; reconcile consistent. Quotes 879-949 min old at 07:09 UTC, so no entry. Overnight risk-off: Brent -3.43% to 89.75, gold -2.68% to 3669.7, copper -1.75%, MSFT -2%, Bitcoin -12%; indices flat. Small items: TTE Enerparc, BP Plataforma Deltana, ST PICadvanced, Pareto on Boliden, SEB downgrade of Aker BP. Shadows TTE.PA up 5d and BOL.ST down 5d. Equity 1969.83 EUR, all cash, total -1.51%. 24 shadow calls still waiting.",
+    "families": {
+      "oil_gas": {"position": "flat", "why": "Company items small and long-dated; Brent 89.75 well below $98 trigger."},
+      "gold_miners": {"position": "flat", "why": "EDV/FRES news already priced; JPM downgraded EDV; gold -2.68%."},
+      "chips": {"position": "flat", "why": "Only soft news (ST bolt-on, IFX commentary); US tech weak; no ASML/Terafab confirmation."},
+      "pharma": {"position": "flat", "why": "Nothing worth trading; Novo oral Ozempic shadow pending."},
+      "copper_uranium": {"position": "flat", "why": "Pareto Boliden note is secondary; copper -1.75%."}
+    },
+    "open_storylines": [
+      {"name": "Novo 25 mg oral Ozempic FDA approval", "status": "open", "note": "NOVO-B.CO up 5d shadow (12-03) pending; watch Copenhagen reaction.", "first_seen": "2026-12-03"},
+      {"name": "OPEC+/Iraq, Iran Hormuz, Brent", "status": "fading", "note": "Brent 89.75 after -3.43%; need confirmed supply loss and Brent >$98. BP.L up 10d shadow pending.", "first_seen": "2026-11-23"},
+      {"name": "US curbs on ASML, MATCH Act; Terafab order", "status": "open", "note": "ASML cut Dutch job plan to 441; watch US decision and Terafab EUV confirmation.", "first_seen": "2026-11-25"},
+      {"name": "Fed hike bets, gold", "status": "open", "note": "Gold -2.68% to 3669.7; 4GLD.DE up and FRES.L down shadows pending; gold-down calls unreliable.", "first_seen": "2026-11-20"},
+      {"name": "Copper vs China demand", "status": "open", "note": "Copper -1.75% to 5.52 despite record-low anode RCs; ANTO.L down 10d and BOL.ST down 5d pending.", "first_seen": "2026-11-25"},
+      {"name": "Boliden upgrades/outlook", "status": "open", "note": "BOL.ST up 10d shadows pending; Pareto 2027 outlook.", "first_seen": "2026-11-25"},
+      {"name": "Sanofi/Insmed", "status": "open", "note": "SAN.PA shadows pending.", "first_seen": "2026-11-24"},
+      {"name": "TotalEnergies bolt-ons", "status": "open", "note": "Enerparc Germany, Teja/Pepulut FID; TTE.PA up 5d shadow (12-04) pending.", "first_seen": "2026-11-25"},
+      {"name": "Eni Argentina LNG FID", "status": "open", "note": "ENI.MI up 10d shadow pending.", "first_seen": "2026-11-27"},
+      {"name": "Endeavour Senegal resources", "status": "fading", "note": "EDV.L up 10d shadow pending; JPM downgrade to Neutral.", "first_seen": "2026-11-27"},
+      {"name": "AstraZeneca ICER price cut", "status": "open", "note": "AZN.L down 5d shadow pending.", "first_seen": "2026-12-01"},
+      {"name": "Bayer litigation", "status": "fading", "note": "Bayer shadows pending.", "first_seen": "2026-11-16"},
+      {"name": "Uranium term price", "status": "fading", "note": "URNU.DE up 10d pending.", "first_seen": "2026-11-27"},
+      {"name": "Stale quotes at decision time", "status": "escalating", "note": "Every 07:09 UTC run sees 880-950 min old closes, blocking all entries; raise run timing with user.", "first_seen": "2026-11-30"}
+    ],
+    "pending_orders": [],
+    "next_job": "Keep handoff under 6000 bytes. Check quote age first; if >60 min stale, log it and do not enter. Confirm TTE.PA up 5d and BOL.ST down 5d shadows (12-04) were recorded. Check Brent vs $98, gold after -2.68%, copper, US ASML/MATCH decision, Terafab confirmation, Copenhagen reaction to Novo oral Ozempic. Buy only on a primary-source, name-specific new event with expected move well above twice entry cost and honest confidence >= 0.52.",
+    "lessons": [
+      {"rule": "Up calls on an already-published or secondary-source company event, made into a falling sector, lose money; such a call needs a primary-source new event (tightens the catalyst test).", "cases": 11, "evidence": "IFX.DE long -9.88%; shadows BP.L up -0.18%, STMPA.PA up -2.38%, IFX.DE up 5d -11.18%, IFX.DE up 10d -16.63%, BESI.AS up -8.14%, IFX.DE up (Vertiv) -11.87%, STMPA.PA up (Roth) -9.76%, ENI.MI up (Ithaca) -0.87%, BAYN.DE up 5d -1.46%, NOVN.SW up (Leqvio) -1.58%, all wrong. Primary events right: GSK.L +2.70%, SAN.PA +16.54%, EQNR.OL +4.31%, TTE.PA Continental +5.88%; NOVN.SW FDA -5.27%, BAYN.DE FDA+DB -6.97% wrong (primary is necessary, not sufficient)."},
+      {"rule": "Hypothesis: down calls on European chips work while US export curbs escalate.", "cases": 3, "evidence": "STMPA.PA down -4.61% and -12.54%, IFX.DE down -16.00% and -2.24% right; BESI.AS down (Netherlands opposes US bill) +1.83% wrong; lowered from 4."}
+    ]
+  }
+}

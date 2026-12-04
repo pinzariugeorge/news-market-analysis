@@ -165,14 +165,13 @@
   {
    "date": "2026-12-03",
    "equity": 1969.83
+  },
+  {
+   "date": "2026-12-04",
+   "equity": 1969.83
   }
  ],
  "notes": [
-  {
-   "time": "2026-11-10T14:38:05Z",
-   "agent": "intraday",
-   "text": "0 orders. No action. The AstraZeneca Omniose deal is a small vaccine bolt-on unlikely to move AZN.L well above its 2.28% entry cost, the Rio Tinto item is commentary, and the REP.MC drop follows crude below $90 that is already known. IFX.DE filled at 50.90 and is at 49.81; the hot US CPI print is macro risk but does not break the record-Q4 and FY2027 guidance catalyst, so hold."
-  },
   {
    "time": "2026-11-10T15:38:16Z",
    "agent": "intraday",
@@ -466,6 +465,11 @@
    "time": "2026-12-04T07:10:51Z",
    "agent": "trader",
    "text": "0 orders. Overnight risk-off with commodities broadly lower (Brent -3.43%, gold -2.68%, copper -1.75%) while European indices are flat, and all traded-name quotes are 879-949 min old prior closes that do not reflect these moves. Today's company items (TTE Enerparc, BP Plataforma Deltana, ST PICadvanced, Pareto on Boliden) are small or secondary relative to the macro pressure, so nothing clears the bar."
+  },
+  {
+   "time": "2026-12-04T16:51:52Z",
+   "agent": "reviewer",
+   "text": "A quiet day for us. No trade. The trader ran at 07:09 UTC, and the latest quotes were 879 to 949 minutes old. By the rules, it did not enter. Overnight the mood was risk-off. Brent fell 3.43 percent to 89.75 dollars, still well below our 98 dollar trigger. Gold fell 2.68 percent to 3669.7. Copper fell 1.75 percent. Microsoft lost 2 percent on an encryption warning, and Bitcoin dropped 12 percent. European indices were flat. Company news was small: TotalEnergies buying Enerparc, BP on Plataforma "
   }
  ],
  "custody_paid": 0.0106,

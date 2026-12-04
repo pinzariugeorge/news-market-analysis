@@ -558,5 +558,53 @@
   "exit_price": 82.25,
   "ret_pct": 5.88,
   "correct": true
+ },
+ "2026-11-26-EQNR.OL-5": {
+  "id": "2026-11-26-EQNR.OL-5",
+  "day": "2026-11-26",
+  "symbol": "EQNR.OL",
+  "direction": "down",
+  "horizon_days": 5,
+  "confidence": 0.52,
+  "catalyst": "Equinor cuts 2026 growth guidance to 3% after Bacalhau, Visund shut-ins - World Oil - 2026-11-26",
+  "entry_price": 384.6000061035156,
+  "currency": "NOK",
+  "entry_cost_pct": 0.67,
+  "exit_date": "2026-12-03",
+  "exit_price": 394.5,
+  "ret_pct": 2.57,
+  "correct": false
+ },
+ "2026-11-26-VVSM.DE-5": {
+  "id": "2026-11-26-VVSM.DE-5",
+  "day": "2026-11-26",
+  "symbol": "VVSM.DE",
+  "direction": "down",
+  "horizon_days": 5,
+  "confidence": 0.52,
+  "catalyst": "ASML Sinks 6% (MATCH Act chip export bill) - TIKR.com - 2026-11-26",
+  "entry_price": 66.19000244140625,
+  "currency": "EUR",
+  "entry_cost_pct": 0.46,
+  "exit_date": "2026-12-03",
+  "exit_price": 81.91999816894531,
+  "ret_pct": 23.76,
+  "correct": false
+ },
+ "2026-11-26-FRES.L-5": {
+  "id": "2026-11-26-FRES.L-5",
+  "day": "2026-11-26",
+  "symbol": "FRES.L",
+  "direction": "down",
+  "horizon_days": 5,
+  "confidence": 0.5,
+  "catalyst": "Gold price falls to a one-year low after US inflation data / Investors anticipate further interest rate hikes - Informat.ro - 2026-11-26",
+  "entry_price": 2076.0,
+  "currency": "GBp",
+  "entry_cost_pct": 1.19,
+  "exit_date": "2026-12-03",
+  "exit_price": 2413.0,
+  "ret_pct": 16.23,
+  "correct": false
  }
 }
